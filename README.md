@@ -97,3 +97,6 @@ Table `found_files` / JSONL fields:
 
 ## License
 [https://github.com/OleLukCie/agent/blob/main/LICENSE]
+
+### DOWNLOAD DATABASE (SQLite)
+[https://github.com/OleLukCie/agent/releases]
