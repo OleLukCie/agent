@@ -1,6 +1,7 @@
 # AGENTS.md & CLAUDE.md Dataset Crawler
 
 > A prototype crawler for building a dedicated search engine for `AGENTS.md` / `CLAUDE.md` files on GitHub.
+<img width="256" height="150" alt="Screenshot 2026-12-08 151549" src="https://github.com/user-attachments/assets/a491cf97-17aa-433c-a1ad-4835c5c563e3" />
 
 ## Project Goal
 
@@ -95,5 +96,4 @@ Table `found_files` / JSONL fields:
 - This is experimental. The `AGENTS.md` convention is still evolving; there is no formal standard yet.
 
 ## License
-
-MIT
+[https://github.com/OleLukCie/agent/blob/main/LICENSE]
