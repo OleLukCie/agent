@@ -1,0 +1,43 @@
+(base) PS D:\develop\agent> gh search repos "stars:1001..* -fork:true" --json fullName,defaultBranch --limit 10
+[
+  {
+    "defaultBranch": "master",
+    "fullName": "codecrafters-io/build-your-own-x"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "sindresorhus/awesome"
+  },
+  {
+    "defaultBranch": "master",
+    "fullName": "public-apis/public-apis"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "morluto/rea"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "freeCodeCamp/freeCodeCamp"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "EbookFoundation/free-programming-books"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "openclaw/openclaw"
+  },
+  {
+    "defaultBranch": "master",
+    "fullName": "donnemartin/system-design-primer"
+  },
+  {
+    "defaultBranch": "master",
+    "fullName": "nilbuild/developer-roadmap"
+  },
+  {
+    "defaultBranch": "main",
+    "fullName": "jwasham/coding-interview-university"
+  }
+]
